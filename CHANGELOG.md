@@ -1,3 +1,50 @@
+## [4.10.0](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/compare/v4.9.5...v4.10.0) (2026-12-02)
+
+### :sparkles: Features
+
+* **cache:** honour the keyPrefix option of the core Redis backend ([16042ec](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/16042ece57d2e2a8944abb443ccc43531782868b))
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.5.3 ([f5f5955](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/f5f5955951d113cbde0a2adc3cd52efab0b35103))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.5.2 ([1e87ab2](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/1e87ab2180be09f8c15bfa4b291135b46fd17279))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.5.0 ([9038c9e](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/9038c9ecbf3e1b25e85119fef3108f7d1568f8b2))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.255 ([5871c13](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/5871c13114fa5ae42b13fa9c14d32bb9a6b0316e))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.253 ([d377bd9](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/d377bd95654974f12ee6303be95d7577939994ae))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.251 ([03ca53e](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/03ca53ea3d61d5a9ee10ca38e8e7a7595d1b5be0))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.249 ([5789805](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/5789805e0912bf6e4ee25c992a83425acc229bf2))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.248 ([b3feb77](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/b3feb7786094cd1b696c9f76f67f23803120a6b2))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.246 ([882359a](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/882359a326e9ddb5152a5f786410604eb09c4f2f))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.245 ([f6dacc4](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/f6dacc4a2cd7152e9ff615b8cba35941165405bf))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.242 ([f5c7320](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/f5c73200707e70431402f4bbc961b064077f4557))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.240 ([b51ef9b](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/b51ef9b75118897fc9d0ceb848407e9ee5c3ea75))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.237 ([03b5c7d](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/03b5c7daa27cd65d28fcb6998c97e795f8a42ff4))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.236 ([117fe80](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/117fe80a9436d6ce759286db931577e1f22b4994))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.235 ([4bdb8e4](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/4bdb8e4a15b1fb748ea2a503da9ef27a5f29bdc2))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.234 ([437423d](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/437423de96fdffb4741f2658dcdcf6a545d07446))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.233 ([58d4e46](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/58d4e466ad5ab4bf0f14b94d43a34df705631049))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.232 ([262d6fc](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/262d6fc2bc149001acd27dec3a361263ad849698))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.231 ([d2b13a7](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/d2b13a7a8ff916cfd8d743aa89e454f723c453df))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.228 ([541b579](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/541b5799837f1cb055bb05576dea5cd4d11c8741))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.227 ([c71b2e0](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/c71b2e0be0d60f57b0a9b37ec6d56d762a15f8aa))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.226 ([11ff219](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/11ff2193bc1bd1dabd7913905cf11e273a447b1d))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.223 ([3f86327](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/3f863271177ce8f25719bb6cbae751cde667f90e))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.221 ([6ed43c4](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/6ed43c432dccbdee92dbadd1791514ea060abf3e))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.220 ([fbc5806](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/fbc580633a9a20e38216f022f59d9b561a495b94))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.219 ([5e5f13d](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/5e5f13d6fc464110f18da2191906402fdae6da27))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.217 ([b6c46ba](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/b6c46baea9e4548e07920c02c6ba9f5cbf0e3763))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.215 ([d6a59d5](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/d6a59d5ec93fd5f38e7f6464435fefd7805f1326))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.214 ([5c0f5af](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/5c0f5afee404198ab51774a22d5d05e6bbad8dfd))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.212 ([809afc0](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/809afc06b142b32a1f119cb9e4e17be70c4f475b))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.211 ([ae1e133](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/ae1e133e11884f9aaf24a7bfc03f5b7d91dd24ef))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.210 ([d205c60](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/d205c60bb54047c04cf573e787eef67442a5ed46))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.209 ([566d74a](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/566d74ab389a9ac1496ed79e6feb03c182cd915f))
+* **deps:** update registry.ole-hartwig.eu/devops/images/valkey docker tag to v2.4.208 ([965b06c](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/965b06cad9e6c5f11c11ea344993255ed54151b7))
+
+### :repeat: Chores
+
+* **deps:** update lefthook hook images ([dd98930](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/commit/dd9893074f89c56a489a9999dbbf5516be150772))
+
 ## [4.9.5](https://git.ole-hartwig.eu/development/moselwal/keyvalue-store/compare/v4.9.4...v4.9.5) (2026-11-25)
 
 ### :repeat: Continuous Integrations
