@@ -66,8 +66,19 @@ final class KeyValueBackend extends RedisBackend implements ConditionalReadBacke
     private const PARENT_OPTION_KEYS = [
         'hostname', 'port', 'database', 'username', 'password',
         'compression', 'compressionLevel', 'connectionTimeout',
-        'persistentConnection', 'defaultLifetime',
+        'persistentConnection', 'defaultLifetime', 'keyPrefix',
     ];
+
+    /**
+     * Capability flag: this backend honours the `keyPrefix` option (core's
+     * RedisBackend::setKeyPrefix()). Up to this version the option was
+     * dropped silently with the other keys outside PARENT_OPTION_KEYS, so
+     * several caches configured to share one database under different
+     * prefixes shared it WITHOUT them -- colliding identifiers, and a flush()
+     * of one (FLUSHDB without a prefix) emptied all. Configuration code that
+     * shares a database checks this constant before it does.
+     */
+    public const SUPPORTS_KEY_PREFIX = true;
 
     /**
      * Atomic write + tag-diff. Replaces TYPO3 Core's 2-3 roundtrip

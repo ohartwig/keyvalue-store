@@ -518,10 +518,29 @@ final class KeyValueBackendTest extends TestCase
         $expected = [
             'hostname', 'port', 'database', 'username', 'password',
             'compression', 'compressionLevel', 'connectionTimeout',
-            'persistentConnection', 'defaultLifetime',
+            'persistentConnection', 'defaultLifetime', 'keyPrefix',
         ];
 
         self::assertSame($expected, $keys);
+    }
+
+    #[Test]
+    public function keyPrefixOptionReachesTheCoreBackend(): void
+    {
+        $backend = new KeyValueBackend(['keyPrefix' => 'consent_catalog:']);
+
+        $prefix = new \ReflectionProperty($backend, 'keyPrefix');
+        self::assertSame('consent_catalog:', $prefix->getValue($backend));
+        self::assertTrue(KeyValueBackend::SUPPORTS_KEY_PREFIX);
+    }
+
+    #[Test]
+    public function withoutKeyPrefixTheBackendKeepsTheEmptyPrefix(): void
+    {
+        $backend = new KeyValueBackend([]);
+
+        $prefix = new \ReflectionProperty($backend, 'keyPrefix');
+        self::assertSame('', $prefix->getValue($backend));
     }
 
     // -------------------------------------------------------------------------
